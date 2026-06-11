@@ -1,0 +1,897 @@
+2026-06-05 16:57:33,838 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://localhost:6333: ResponseHandlingException: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+2026-06-05 16:58:19,320 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://localhost:6333: UnexpectedResponse: Unexpected Response: 500 (Internal Privoxy Error)
+Raw response content:
+b'<html>\n<head>\n <title>500 Internal Privoxy Error</title>\n <link rel="shortcut icon" href="http://config.privoxy.org/error-favicon.ico" type="image/x-icon"></head>\n<body>\n<h1>500 Internal Privoxy Er ...'
+2026-06-05 17:02:13,360 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://localhost:6333: UnexpectedResponse: Unexpected Response: 500 (Internal Privoxy Error)
+Raw response content:
+b'<html>\n<head>\n <title>500 Internal Privoxy Error</title>\n <link rel="shortcut icon" href="http://config.privoxy.org/error-favicon.ico" type="image/x-icon"></head>\n<body>\n<h1>500 Internal Privoxy Er ...'
+2026-06-05 17:18:31,051 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://localhost:6333: UnexpectedResponse: Unexpected Response: 500 (Internal Privoxy Error)
+Raw response content:
+b'<html>\n<head>\n <title>500 Internal Privoxy Error</title>\n <link rel="shortcut icon" href="http://config.privoxy.org/error-favicon.ico" type="image/x-icon"></head>\n<body>\n<h1>500 Internal Privoxy Er ...'
+2026-06-05 17:19:21,772 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://127.0.0.1:6333: UnexpectedResponse: Unexpected Response: 500 (Internal Privoxy Error)
+Raw response content:
+b'<html>\n<head>\n <title>500 Internal Privoxy Error</title>\n <link rel="shortcut icon" href="http://config.privoxy.org/error-favicon.ico" type="image/x-icon"></head>\n<body>\n<h1>500 Internal Privoxy Er ...'
+2026-06-05 17:31:31,988 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://127.0.0.1:6333: TypeError: Client.__init__() got an unexpected keyword argument 'ignore_proxy'
+2026-06-05 17:36:15,838 - vectorizer.app.core.logger - ERROR - All 8 embedding models failed. The API may not support embeddings.
+2026-06-05 17:36:15,839 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 17:36:15,844 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 17:36:15,844 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 17:44:11,540 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: timed out
+2026-06-05 17:47:18,938 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: timed out
+2026-06-05 17:59:45,083 - vectorizer.app.core.logger - ERROR - All 8 embedding models failed. The API may not support embeddings.
+2026-06-05 17:59:45,083 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 17:59:45,085 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 17:59:45,085 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 21:55:38,028 - vectorizer.app.core.logger - WARNING - Error getting models list: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:55:59,072 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-3-small: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:56:20,132 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-3-large: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:56:41,193 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-ada-002: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:57:02,230 - vectorizer.app.core.logger - WARNING - Error testing model embedding-ada-002: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:57:23,264 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-v1: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:57:44,302 - vectorizer.app.core.logger - WARNING - Error testing model embedding-v1: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:58:05,344 - vectorizer.app.core.logger - WARNING - Error testing model ada: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:58:26,400 - vectorizer.app.core.logger - WARNING - Error testing model davinci: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 21:58:26,401 - vectorizer.app.core.logger - ERROR - All 8 embedding models failed. The API may not support embeddings.
+2026-06-05 21:58:26,401 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 21:58:26,401 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 21:58:26,402 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 22:07:59,730 - vectorizer.app.core.logger - WARNING - Error getting models list: Newline or carriage return detected in headers. Potential header injection attack.
+2026-06-05 22:08:20,788 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-3-small: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 22:08:41,812 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-3-large: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 22:09:02,867 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-ada-002: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 22:09:23,911 - vectorizer.app.core.logger - WARNING - Error testing model embedding-ada-002: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 22:10:00,349 - vectorizer.app.core.logger - WARNING - Error testing model text-embedding-ada-002: ClientConnectorError: Cannot connect to host api.openai.com:443 ssl:default [信号灯超时时间已到]
+2026-06-05 22:14:56,592 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 429 - {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and bil...
+2026-06-05 22:14:57,440 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 429 - {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and bil...
+2026-06-05 22:14:57,852 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 429 - {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and bil...
+2026-06-05 22:14:58,938 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {
+    "error": {
+        "message": "The model `embedding-ada-002` does not exist or you do not have...
+2026-06-05 22:14:59,819 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {
+    "error": {
+        "message": "The model `text-embedding-v1` does not exist or you do not have...
+2026-06-05 22:15:00,664 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {
+    "error": {
+        "message": "The model `embedding-v1` does not exist or you do not have acce...
+2026-06-05 22:15:01,204 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {
+    "error": {
+        "message": "The model `ada` has been deprecated, learn more here: https://p...
+2026-06-05 22:15:02,690 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {
+    "error": {
+        "message": "The model `davinci` has been deprecated, learn more here: https...
+2026-06-05 22:15:02,691 - vectorizer.app.core.logger - ERROR - All 8 embedding models failed. The API may not support embeddings.
+2026-06-05 22:15:02,692 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 22:15:02,694 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 22:15:02,695 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 22:29:57,321 - vectorizer.app.core.logger - WARNING - Could not get models list: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-06-05 22:29:57,863 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:29:58,581 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:29:59,098 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:29:59,564 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:33:24,889 - vectorizer.app.core.logger - WARNING - Could not get models list: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-06-05 22:33:25,363 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:33:28,252 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:04,808 - vectorizer.app.core.logger - WARNING - Could not get models list: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-06-05 22:35:06,223 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:07,021 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:07,563 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:08,451 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:09,222 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:10,360 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:37,471 - vectorizer.app.core.logger - WARNING - Could not get models list: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}
+2026-06-05 22:35:38,921 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:39,327 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:35:40,441 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 401 - {"error":{"code":"401","message":"令牌已过期或验证不正确"}}...
+2026-06-05 22:39:25,599 - vectorizer.app.core.logger - WARNING - Could not get models list: HTTP 404 - {"timestamp":"2026-06-05T14:39:26.694+00:00","status":404,"error":"Not Found","path":"/v4/embedding-3"}
+2026-06-05 22:39:27,529 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 404 - {"timestamp":"2026-06-05T14:39:28.486+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:39:28,247 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 404 - {"timestamp":"2026-06-05T14:39:29.276+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:44:54,254 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T14:44:55.148+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:44:54,865 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 404 - {"timestamp":"2026-06-05T14:44:55.886+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:44:55,258 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 404 - {"timestamp":"2026-06-05T14:44:56.294+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:44:55,693 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:44:56.708+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:50:59,883 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:00.976+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:00,177 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:01.275+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:00,713 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:01.810+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:00,883 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:01.977+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:01,177 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:02.274+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:01,465 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:02.556+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:01,779 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:02.860+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:01,941 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:03.035+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:02,092 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {"timestamp":"2026-06-05T14:51:03.188+00:00","status":404,"error":"Not Found","path":"/v4/v1/embeddi...
+2026-06-05 22:51:02,092 - vectorizer.app.core.logger - ERROR - All 9 embedding models failed. The API may not support embeddings.
+2026-06-05 22:51:02,092 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 22:51:02,094 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 22:51:02,094 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 22:51:59,607 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:00.700+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:51:59,797 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:00.891+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:51:59,957 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:01.051+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:00,265 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:01.355+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:00,553 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:01.642+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:00,726 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:01.818+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:00,907 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:01.994+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:01,207 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:02.299+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:01,375 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {"timestamp":"2026-06-05T14:52:02.461+00:00","status":404,"error":"Not Found","path":"/v4/"}...
+2026-06-05 22:52:01,376 - vectorizer.app.core.logger - ERROR - All 9 embedding models failed. The API may not support embeddings.
+2026-06-05 22:52:01,377 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 22:52:01,379 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 22:52:01,380 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 22:53:03,493 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:04.589+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:03,772 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:04.867+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:03,918 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:05.013+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:04,088 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:05.181+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:04,382 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:05.471+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:04,565 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:05.650+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:04,861 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:05.959+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:05,045 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:06.141+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:05,233 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {"timestamp":"2026-06-05T14:53:06.328+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 22:53:05,233 - vectorizer.app.core.logger - ERROR - All 9 embedding models failed. The API may not support embeddings.
+2026-06-05 22:53:05,234 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 22:53:05,235 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 22:53:05,235 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:00:08,936 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:10.037+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:09,119 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-small failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:10.212+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:09,290 - vectorizer.app.core.logger - WARNING - Model text-embedding-3-large failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:10.388+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:09,440 - vectorizer.app.core.logger - WARNING - Model text-embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:10.543+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:09,759 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:10.859+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:10,060 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:11.147+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:10,215 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:11.318+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:10,600 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:11.696+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:10,909 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {"timestamp":"2026-06-05T15:00:12.006+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:00:10,911 - vectorizer.app.core.logger - ERROR - All 9 embedding models failed. The API may not support embeddings.
+2026-06-05 23:00:10,912 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:00:10,916 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:00:10,916 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:01:54,276 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:01:55.374+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:01:54,606 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T15:01:55.694+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:01:54,787 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T15:01:55.883+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:01:54,952 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T15:01:56.047+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:01:55,121 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {"timestamp":"2026-06-05T15:01:56.221+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:01:55,301 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {"timestamp":"2026-06-05T15:01:56.397+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:01:55,301 - vectorizer.app.core.logger - ERROR - All 6 embedding models failed. The API may not support embeddings.
+2026-06-05 23:01:55,301 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:01:55,302 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:01:55,303 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:16:10,893 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:16:11.991+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:16:11,075 - vectorizer.app.core.logger - WARNING - Model embedding-ada-002 failed: HTTP 404 - {"timestamp":"2026-06-05T15:16:12.176+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:16:11,237 - vectorizer.app.core.logger - WARNING - Model text-embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T15:16:12.342+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:16:11,418 - vectorizer.app.core.logger - WARNING - Model embedding-v1 failed: HTTP 404 - {"timestamp":"2026-06-05T15:16:12.515+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:16:11,561 - vectorizer.app.core.logger - WARNING - Model ada failed: HTTP 404 - {"timestamp":"2026-06-05T15:16:12.657+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:16:11,989 - vectorizer.app.core.logger - WARNING - Model davinci failed: HTTP 404 - {"timestamp":"2026-06-05T15:16:13.048+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:16:11,990 - vectorizer.app.core.logger - ERROR - All 6 embedding models failed. The API may not support embeddings.
+2026-06-05 23:16:11,991 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:16:11,993 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:16:11,993 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:19:32,420 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:19:33.515+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:19:32,422 - vectorizer.app.core.logger - ERROR - All 1 embedding models failed. The API may not support embeddings.
+2026-06-05 23:19:32,423 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:19:32,426 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:19:32,426 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:21:14,485 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:21:15.588+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:21:14,487 - vectorizer.app.core.logger - ERROR - All 1 embedding models failed. The API may not support embeddings.
+2026-06-05 23:21:14,487 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:21:14,491 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:21:14,492 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:22:55,242 - vectorizer.app.core.logger - WARNING - Error testing model embedding-3: TypeError: unsupported operand type(s) for &: 'str' and 'str'
+2026-06-05 23:22:55,242 - vectorizer.app.core.logger - ERROR - All 1 embedding models failed. The API may not support embeddings.
+2026-06-05 23:22:55,242 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:22:55,243 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:22:55,243 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:23:53,980 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:23:54.823+00:00","status":404,"error":"Not Found","path":"/v5"}...
+2026-06-05 23:23:53,982 - vectorizer.app.core.logger - ERROR - All 1 embedding models failed. The API may not support embeddings.
+2026-06-05 23:23:53,983 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:23:53,986 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:23:53,987 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:24:30,836 - vectorizer.app.core.logger - WARNING - Model embedding-3 failed: HTTP 404 - {"timestamp":"2026-06-05T15:24:31.938+00:00","status":404,"error":"Not Found","path":"/v4"}...
+2026-06-05 23:24:30,837 - vectorizer.app.core.logger - ERROR - All 1 embedding models failed. The API may not support embeddings.
+2026-06-05 23:24:30,837 - vectorizer.app.core.logger - ERROR - Consider using a different API provider or local embedding model.
+2026-06-05 23:24:30,839 - vectorizer.app.core.logger - ERROR - Embedding API connection failed. Please check your configuration.
+2026-06-05 23:24:30,839 - vectorizer.app.core.logger - ERROR - See EMBEDDING_SETUP.md for configuration instructions.
+2026-06-05 23:26:21,140 - vectorizer.app.core.logger - WARNING - ⚠️ Found 2 documents still exceeding 2048 chars, applying emergency truncation...
+2026-06-05 23:26:21,141 - vectorizer.app.core.logger - WARNING -   Document 2: truncated from 5044 to 2000 chars
+2026-06-05 23:26:21,141 - vectorizer.app.core.logger - WARNING -   Document 4: truncated from 2338 to 2000 chars
+2026-06-05 23:26:21,699 - vectorizer.app.core.logger - ERROR - 💥 Error upserting to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.00172215}'
+2026-06-05 23:26:21,700 - vectorizer.app.core.logger - ERROR - ❌ An error occurred while processing faq: UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.00172215}'
+2026-06-05 23:26:21,700 - vectorizer.app.core.logger - ERROR - Detailed error information:
+Traceback (most recent call last):
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\main.py", line 50, in create_collections
+    vectordb.create_embeddings()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 613, in create_embeddings
+    asyncio.run(self.create_embeddings_async())
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\base_events.py", line 664, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 263, in create_embeddings_async
+    await self.index_faq_docs()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 600, in index_faq_docs
+    self.client.upsert(
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_client.py", line 1633, in upsert
+    return self._client.upsert(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_remote.py", line 1911, in upsert
+    http_result = self.openapi_client.points_api.upsert_points(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 987, in upsert_points
+    return self._build_for_upsert_points(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 512, in _build_for_upsert_points
+    return self.api_client.request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 95, in request
+    return self.send(request, type_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 130, in send
+    raise UnexpectedResponse.for_response(response)
+qdrant_client.http.exceptions.UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.00172215}'
+2026-06-05 23:26:23,310 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000014502}'
+2026-06-05 23:26:24,886 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000020502}'
+2026-06-05 23:26:26,296 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000014801}'
+2026-06-05 23:26:27,913 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000023102}'
+2026-06-05 23:26:27,915 - vectorizer.app.core.logger - WARNING - ❌ Failed to process 1 collections:
+2026-06-05 23:26:27,915 - vectorizer.app.core.logger - WARNING -    • faq -> faq_collection: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vect...
+2026-06-05 23:31:44,861 - vectorizer.app.core.logger - WARNING - ⚠️ Found 2 documents still exceeding 2048 chars, applying emergency truncation...
+2026-06-05 23:31:44,862 - vectorizer.app.core.logger - WARNING -   Document 2: truncated from 5044 to 2000 chars
+2026-06-05 23:31:44,863 - vectorizer.app.core.logger - WARNING -   Document 4: truncated from 2338 to 2000 chars
+2026-06-05 23:31:45,420 - vectorizer.app.core.logger - ERROR - 💥 Error upserting to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000022702}'
+2026-06-05 23:31:45,421 - vectorizer.app.core.logger - ERROR - ❌ An error occurred while processing faq: UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000022702}'
+2026-06-05 23:31:45,421 - vectorizer.app.core.logger - ERROR - Detailed error information:
+Traceback (most recent call last):
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\main.py", line 50, in create_collections
+    vectordb.create_embeddings()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 614, in create_embeddings
+    asyncio.run(self.create_embeddings_async())
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\base_events.py", line 664, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 264, in create_embeddings_async
+    await self.index_faq_docs()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 601, in index_faq_docs
+    self.client.upsert(
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_client.py", line 1633, in upsert
+    return self._client.upsert(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_remote.py", line 1911, in upsert
+    http_result = self.openapi_client.points_api.upsert_points(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 987, in upsert_points
+    return self._build_for_upsert_points(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 512, in _build_for_upsert_points
+    return self.api_client.request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 95, in request
+    return self.send(request, type_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 130, in send
+    raise UnexpectedResponse.for_response(response)
+qdrant_client.http.exceptions.UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000022702}'
+2026-06-05 23:31:46,439 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000016201}'
+2026-06-05 23:31:47,620 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000018102}'
+2026-06-05 23:31:48,734 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000012401}'
+2026-06-05 23:31:49,740 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000014101}'
+2026-06-05 23:31:49,742 - vectorizer.app.core.logger - WARNING - ❌ Failed to process 1 collections:
+2026-06-05 23:31:49,742 - vectorizer.app.core.logger - WARNING -    • faq -> faq_collection: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vect...
+2026-06-05 23:34:31,799 - vectorizer.app.core.logger - WARNING - ⚠️ Found 2 documents still exceeding 2048 chars, applying emergency truncation...
+2026-06-05 23:34:31,800 - vectorizer.app.core.logger - WARNING -   Document 2: truncated from 5044 to 2000 chars
+2026-06-05 23:34:31,800 - vectorizer.app.core.logger - WARNING -   Document 4: truncated from 2338 to 2000 chars
+2026-06-05 23:34:32,653 - vectorizer.app.core.logger - ERROR - 💥 Error upserting to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000018902}'
+2026-06-05 23:34:32,654 - vectorizer.app.core.logger - ERROR - ❌ An error occurred while processing faq: UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000018902}'
+2026-06-05 23:34:32,655 - vectorizer.app.core.logger - ERROR - Detailed error information:
+Traceback (most recent call last):
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\main.py", line 50, in create_collections
+    vectordb.create_embeddings()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 614, in create_embeddings
+    asyncio.run(self.create_embeddings_async())
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\base_events.py", line 664, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 264, in create_embeddings_async
+    await self.index_faq_docs()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 601, in index_faq_docs
+    self.client.upsert(
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_client.py", line 1633, in upsert
+    return self._client.upsert(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_remote.py", line 1911, in upsert
+    http_result = self.openapi_client.points_api.upsert_points(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 987, in upsert_points
+    return self._build_for_upsert_points(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 512, in _build_for_upsert_points
+    return self.api_client.request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 95, in request
+    return self.send(request, type_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 130, in send
+    raise UnexpectedResponse.for_response(response)
+qdrant_client.http.exceptions.UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000018902}'
+2026-06-05 23:34:33,740 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000015401}'
+2026-06-05 23:34:34,945 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000018501}'
+2026-06-05 23:34:35,856 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000014201}'
+2026-06-05 23:34:37,132 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000014501}'
+2026-06-05 23:34:37,134 - vectorizer.app.core.logger - WARNING - ❌ Failed to process 1 collections:
+2026-06-05 23:34:37,134 - vectorizer.app.core.logger - WARNING -    • faq -> faq_collection: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vect...
+2026-06-05 23:38:50,990 - vectorizer.app.core.logger - WARNING - ⚠️ Found 2 documents still exceeding 2048 chars, applying emergency truncation...
+2026-06-05 23:38:50,991 - vectorizer.app.core.logger - WARNING -   Document 2: truncated from 5044 to 2000 chars
+2026-06-05 23:38:50,991 - vectorizer.app.core.logger - WARNING -   Document 4: truncated from 2338 to 2000 chars
+2026-06-05 23:38:51,524 - vectorizer.app.core.logger - ERROR - 💥 Error upserting to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000028503}'
+2026-06-05 23:38:51,526 - vectorizer.app.core.logger - ERROR - ❌ An error occurred while processing faq: UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000028503}'
+2026-06-05 23:38:51,526 - vectorizer.app.core.logger - ERROR - Detailed error information:
+Traceback (most recent call last):
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\main.py", line 50, in create_collections
+    vectordb.create_embeddings()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 614, in create_embeddings
+    asyncio.run(self.create_embeddings_async())
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\asyncio\base_events.py", line 664, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 264, in create_embeddings_async
+    await self.index_faq_docs()
+  File "E:\PyCharm\langgraph_multi-agent-rag-customer-support\vectorizer\app\vectordb\vectordb.py", line 601, in index_faq_docs
+    self.client.upsert(
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_client.py", line 1633, in upsert
+    return self._client.upsert(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\qdrant_remote.py", line 1911, in upsert
+    http_result = self.openapi_client.points_api.upsert_points(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 987, in upsert_points
+    return self._build_for_upsert_points(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api\points_api.py", line 512, in _build_for_upsert_points
+    return self.api_client.request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 95, in request
+    return self.send(request, type_)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\pypoetry\Cache\virtualenvs\customer-support-chat-dD3FGIY1-py3.12\Lib\site-packages\qdrant_client\http\api_client.py", line 130, in send
+    raise UnexpectedResponse.for_response(response)
+qdrant_client.http.exceptions.UnexpectedResponse: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000028503}'
+2026-06-05 23:38:52,520 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000013502}'
+2026-06-05 23:38:53,630 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000050407}'
+2026-06-05 23:38:54,736 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000013102}'
+2026-06-05 23:38:55,928 - vectorizer.app.core.logger - ERROR - ❌ Error upserting batch to Qdrant: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vector dimension error: expected dim: 1536, got 2048"},"time":0.000013802}'
+2026-06-05 23:38:55,930 - vectorizer.app.core.logger - WARNING - ❌ Failed to process 1 collections:
+2026-06-05 23:38:55,930 - vectorizer.app.core.logger - WARNING -    • faq -> faq_collection: Unexpected Response: 400 (Bad Request)
+Raw response content:
+b'{"status":{"error":"Wrong input: Vect...
+2026-06-05 23:41:12,202 - vectorizer.app.core.logger - WARNING - ⚠️ Found 2 documents still exceeding 2048 chars, applying emergency truncation...
+2026-06-05 23:41:12,203 - vectorizer.app.core.logger - WARNING -   Document 2: truncated from 5044 to 2000 chars
+2026-06-05 23:41:12,203 - vectorizer.app.core.logger - WARNING -   Document 4: truncated from 2338 to 2000 chars
+2026-06-08 09:49:04,505 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+2026-06-08 15:23:55,354 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-08 15:23:55,372 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-08 15:23:55,372 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-08 15:23:55,373 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-08 15:23:59,162 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-08 15:23:59,164 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-08 15:23:59,165 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-08 15:23:59,165 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-08 15:26:48,489 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-08 15:26:48,495 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-08 15:26:48,495 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-08 15:26:48,495 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-09 20:43:31,974 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-09 20:43:32,001 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-09 20:43:32,002 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-09 20:43:32,002 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-09 21:00:14,680 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-09 21:00:14,683 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-09 21:00:14,684 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-09 21:00:14,684 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-09 22:08:41,082 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-09 22:08:41,086 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-09 22:08:41,086 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-09 22:08:41,086 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-09 22:47:39,172 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: timed out
+2026-06-09 22:49:43,950 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: timed out
+2026-06-09 22:51:43,432 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: timed out
+2026-06-09 22:54:47,650 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: timed out
+2026-06-09 23:09:46,270 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: UnexpectedResponse: Unexpected Response: 500 (Internal Privoxy Error)
+Raw response content:
+b'<html>\n<head>\n <title>500 Internal Privoxy Error</title>\n <link rel="shortcut icon" href="http://config.privoxy.org/error-favicon.ico" type="image/x-icon"></head>\n<body>\n<h1>500 Internal Privoxy Er ...'
+2026-06-09 23:27:13,746 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-09 23:27:13,756 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-09 23:27:13,756 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-09 23:27:13,758 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-11 10:09:24,935 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+2026-06-11 10:13:36,672 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-11 10:13:36,676 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-11 10:13:36,676 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-11 10:13:36,676 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-11 12:39:42,095 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 12:39:42,095 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 12:39:42,096 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 12:39:42,096 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 12:39:42,376 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 12:39:44,408 - vectorizer.app.core.logger - ERROR - ❌ Failed to connect to Qdrant at http://192.168.0.4:6333: ResponseHandlingException: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+2026-06-11 12:40:50,519 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 12:40:50,520 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 12:40:50,520 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 12:40:50,521 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 12:40:50,772 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 12:40:50,794 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 12:40:50,795 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 12:40:50,795 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 12:40:50,796 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 12:40:50,796 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 12:40:50,796 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 12:40:50,801 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 12:40:50,802 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 12:40:50,803 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 12:40:50,803 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 12:40:51,136 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 12:40:51,157 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 12:40:51,158 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 12:40:51,158 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 12:40:51,159 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 12:40:51,159 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 12:40:51,160 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 12:40:51,170 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 12:40:51,170 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 12:40:51,171 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 12:40:51,171 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 12:40:51,427 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 12:40:51,442 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 12:40:51,442 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 12:40:51,443 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 12:40:51,443 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 12:40:51,443 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 12:40:51,444 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 12:40:51,454 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 12:40:51,455 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 12:40:51,456 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 12:40:51,456 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 12:40:51,711 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 12:40:51,727 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 12:40:51,728 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 12:40:51,729 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 12:40:51,729 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 12:40:51,729 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 12:40:51,730 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 12:40:51,739 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 12:40:51,740 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 12:40:51,740 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 12:40:51,740 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 12:40:51,997 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 12:40:52,011 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 12:40:52,012 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 12:40:52,012 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 12:40:52,013 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 12:40:52,013 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 12:40:52,013 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:00:49,769 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:00:49,770 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:00:49,770 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:00:49,771 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:00:50,025 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:00:50,050 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:00:50,051 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:00:50,051 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:00:50,052 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:00:50,052 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:00:50,053 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:00:50,058 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:00:50,058 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:00:50,059 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:00:50,059 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:00:50,314 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:00:50,336 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:00:50,336 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:00:50,337 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:00:50,338 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:00:50,338 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:00:50,339 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:00:50,349 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:00:50,349 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:00:50,350 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:00:50,350 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:00:50,609 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:00:50,636 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:00:50,637 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:00:50,638 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:00:50,638 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:00:50,639 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:00:50,639 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:00:50,648 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:00:50,648 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:00:50,649 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:00:50,649 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:00:50,981 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:00:51,002 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:00:51,003 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:00:51,003 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:00:51,004 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:00:51,004 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:00:51,005 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:00:51,014 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:00:51,015 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:00:51,016 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:00:51,017 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:00:51,276 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:00:51,301 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:00:51,302 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:00:51,302 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:00:51,303 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:00:51,303 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:00:51,304 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:01:34,651 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:01:34,652 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:01:34,652 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:01:34,653 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:01:34,938 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:01:34,962 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:01:34,962 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:01:34,963 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:01:34,963 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:01:34,963 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:01:34,964 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:01:34,970 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:01:34,970 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:01:34,971 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:01:34,971 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:01:35,336 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:01:35,341 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:01:35,341 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:01:35,342 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:01:35,342 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:01:35,342 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:01:35,343 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:01:35,353 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:01:35,354 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:01:35,354 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:01:35,355 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:01:35,640 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:01:35,661 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:01:35,661 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:01:35,662 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:01:35,662 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:01:35,662 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:01:35,663 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:01:35,674 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:01:35,674 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:01:35,675 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:01:35,675 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:01:35,964 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:01:35,968 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:01:35,969 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:01:35,969 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:01:35,970 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:01:35,970 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:01:35,970 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:01:35,979 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:01:35,980 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:01:35,980 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:01:35,981 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:01:36,283 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:01:36,312 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:01:36,313 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:01:36,313 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:01:36,314 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:01:36,314 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:01:36,314 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:03:27,385 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:03:27,385 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:03:27,386 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:03:27,387 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:03:27,675 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:03:27,704 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:03:27,704 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:03:27,705 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:03:27,706 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:03:27,707 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:03:27,708 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:03:27,718 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:03:27,718 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:03:27,719 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:03:27,720 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:03:28,046 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:03:28,061 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:03:28,062 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:03:28,063 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:03:28,063 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:03:28,064 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:03:28,064 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:03:28,074 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:03:28,075 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:03:28,075 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:03:28,076 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:03:28,333 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:03:28,362 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:03:28,362 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:03:28,363 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:03:28,363 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:03:28,364 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:03:28,365 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:03:28,373 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:03:28,373 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:03:28,374 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:03:28,375 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:03:28,636 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:03:28,660 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:03:28,660 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:03:28,661 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:03:28,661 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:03:28,662 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:03:28,663 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:03:28,670 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:03:28,671 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:03:28,671 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:03:28,671 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:03:28,928 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:03:28,947 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:03:28,947 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:03:28,948 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:03:28,948 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:03:28,949 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:03:28,949 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:07:58,195 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:07:58,196 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:07:58,196 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:07:58,196 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:07:58,468 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:07:58,496 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:07:58,497 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:07:58,497 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:07:58,498 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:07:58,498 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:07:58,499 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:07:58,503 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:07:58,504 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:07:58,504 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:07:58,505 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:07:58,853 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:07:58,874 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:07:58,875 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:07:58,875 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:07:58,876 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:07:58,876 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:07:58,877 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:07:58,886 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:07:58,887 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:07:58,887 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:07:58,888 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:07:59,146 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:07:59,174 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:07:59,175 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:07:59,175 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:07:59,176 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:07:59,176 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:07:59,177 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:07:59,185 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:07:59,185 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:07:59,186 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:07:59,187 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:07:59,450 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:07:59,477 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:07:59,477 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:07:59,478 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:07:59,478 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:07:59,479 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:07:59,479 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:07:59,490 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:07:59,490 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:07:59,491 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:07:59,492 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:07:59,747 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:07:59,776 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:07:59,776 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:07:59,777 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:07:59,777 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:07:59,778 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:07:59,778 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:13:56,976 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:13:56,976 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:13:56,977 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:13:56,977 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:13:57,238 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:13:57,258 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:13:57,258 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:13:57,259 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:13:57,259 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:13:57,260 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:13:57,260 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:13:57,266 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:13:57,267 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:13:57,268 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:13:57,268 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:13:57,595 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:13:57,626 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:13:57,627 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:13:57,627 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:13:57,628 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:13:57,628 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:13:57,629 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:13:57,644 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:13:57,645 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:13:57,645 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:13:57,645 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:13:57,905 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:13:57,925 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:13:57,926 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:13:57,927 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:13:57,927 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:13:57,928 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:13:57,928 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:13:57,938 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:13:57,939 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:13:57,939 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:13:57,940 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:13:58,225 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:13:58,239 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:13:58,240 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:13:58,240 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:13:58,240 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:13:58,240 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:13:58,241 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 13:13:58,249 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 13:13:58,249 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 13:13:58,249 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 13:13:58,251 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 13:13:58,506 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 13:13:58,522 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 13:13:58,523 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 13:13:58,524 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 13:13:58,524 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 13:13:58,524 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 13:13:58,525 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 16:09:38,039 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-11 16:09:38,046 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-11 16:09:38,046 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-11 16:09:38,046 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-11 16:21:51,978 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 401 - {'error': {'code': '401', 'message': '令牌已过期或验证不正确'}}
+2026-06-11 16:21:51,979 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-11 16:21:51,979 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-11 16:21:51,980 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-11 16:40:02,484 - vectorizer.app.core.logger - ERROR - API embedding failed: Error code: 404 - {'timestamp': '2026-06-11T08:40:03.400+00:00', 'status': 404, 'error': 'Not Found', 'path': '/v4/embeddings/embeddings'}
+2026-06-11 16:40:02,486 - vectorizer.app.core.logger - ERROR - sentence-transformers not installed. Install with: pip install sentence-transformers
+2026-06-11 16:40:02,487 - vectorizer.app.core.logger - ERROR - Error generating local embeddings: No module named 'sentence_transformers'
+2026-06-11 16:40:02,487 - vectorizer.app.core.logger - ERROR - Local embedding fallback also failed: No module named 'sentence_transformers'
+2026-06-11 17:20:32,411 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 17:20:32,411 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 17:20:32,412 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 17:20:32,413 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 17:20:32,668 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 17:20:32,696 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 17:20:32,697 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 17:20:32,697 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 17:20:32,698 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 17:20:32,699 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 17:20:32,699 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 17:20:32,706 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 17:20:32,706 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 17:20:32,707 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 17:20:32,707 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 17:20:33,048 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 17:20:33,074 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 17:20:33,075 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 17:20:33,075 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 17:20:33,076 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 17:20:33,076 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 17:20:33,076 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 17:20:33,086 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 17:20:33,087 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 17:20:33,087 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 17:20:33,088 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 17:20:33,358 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 17:20:33,376 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 17:20:33,376 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 17:20:33,377 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 17:20:33,377 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 17:20:33,378 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 17:20:33,378 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 17:20:33,389 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 17:20:33,389 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 17:20:33,390 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 17:20:33,391 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 17:20:33,653 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 17:20:33,691 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 17:20:33,692 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 17:20:33,693 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 17:20:33,694 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 17:20:33,695 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 17:20:33,696 - vectorizer.app.core.logger - INFO -   📁 hotels_collection
+2026-06-11 17:20:33,708 - vectorizer.app.core.logger - INFO - 🔗 Connecting to Qdrant...
+2026-06-11 17:20:33,709 - vectorizer.app.core.logger - INFO - 🌐 URL: http://192.168.0.4:6333
+2026-06-11 17:20:33,710 - vectorizer.app.core.logger - INFO - 🔑 API Key: None
+2026-06-11 17:20:33,710 - vectorizer.app.core.logger - INFO - 🔓 No API key - connecting without authentication
+2026-06-11 17:20:33,976 - vectorizer.app.core.logger - INFO - 🧪 Testing connection by getting collections...
+2026-06-11 17:20:33,991 - vectorizer.app.core.logger - INFO - ✅ Connected to Qdrant successfully! Found 5 existing collections:
+2026-06-11 17:20:33,991 - vectorizer.app.core.logger - INFO -   📁 car_rentals_collection
+2026-06-11 17:20:33,992 - vectorizer.app.core.logger - INFO -   📁 excursions_collection
+2026-06-11 17:20:33,992 - vectorizer.app.core.logger - INFO -   📁 faq_collection
+2026-06-11 17:20:33,992 - vectorizer.app.core.logger - INFO -   📁 flights_collection
+2026-06-11 17:20:33,993 - vectorizer.app.core.logger - INFO -   📁 hotels_collection

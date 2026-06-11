@@ -1,0 +1,27 @@
+{
+  "session_id": "e483f14e-ed92-4a44-9a4e-d1e5c84030cd",
+  "chat_history": [
+    {
+      "timestamp": "2026-06-06T20:16:41.301220",
+      "user_message": "where is bejing",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    }
+  ],
+  "pending_action": null,
+  "user_decision": null,
+  "operation_log": [
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "where is bejing",
+      "timestamp": "2026-06-06T20:15:36.886431"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "Request timed out.",
+      "timestamp": "2026-06-06T20:16:41.300221"
+    }
+  ],
+  "created_at": "2026-06-06T20:15:08.845916"
+}

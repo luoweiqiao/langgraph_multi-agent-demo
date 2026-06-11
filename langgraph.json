@@ -1,0 +1,6 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "customer_support_chat.app.graph:multi_agentic_graph"
+  }
+}

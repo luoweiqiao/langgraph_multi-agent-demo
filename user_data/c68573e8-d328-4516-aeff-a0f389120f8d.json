@@ -1,0 +1,546 @@
+{
+  "session_id": "c68573e8-d328-4516-aeff-a0f389120f8d",
+  "chat_history": [
+    {
+      "timestamp": "2026-06-09T15:44:31.483711",
+      "user_message": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-09T23:27:17.412922",
+      "user_message": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    }
+  ],
+  "pending_action": null,
+  "user_decision": null,
+  "operation_log": [
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T14:59:26.509664"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_c64f0e7e29034c36b866ce30",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T14:59:37.977528"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_32ac2cc0c2bf441ebcca9fc0",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T14:59:43.270977"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_9a591398f68442dd817b6c9b",
+        "parameters": {
+          "query": "Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T14:59:47.401982"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T15:23:03.697554"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_1c252bfed138435caadaf3d6",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:23:09.748625"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_9c0b7e993dcb42afbf15b8c8",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:23:15.892345"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_fc1489a67d994b4ab1a38252",
+        "parameters": {
+          "query": "Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T15:23:21.807662"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T15:31:49.646395"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_77a84653e08c4be1886dfb2c",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:31:56.206351"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_e54c78ef8b064ae1a65dbd30",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:31:59.757859"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_35d7d7f978cd462e9a927698",
+        "parameters": {
+          "query": "Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T15:32:03.823314"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T15:44:17.496265"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_abbda991f4614323bdc00944",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:44:21.565033"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_5c96db1b40d5478e8896d167",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:44:24.482704"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_2f0e8595ce16458cb75d7460",
+        "parameters": {
+          "query": "Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T15:44:27.954657"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "Last message is not an AIMessage",
+      "timestamp": "2026-06-09T15:44:31.482711"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T15:48:19.208754"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_b4ea1f8f105749f88f3b3f1d",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:48:26.319287"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_fd2f7e1c1644498898da177f",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:48:30.438458"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_fe052cf7fdad4a2f817af9f7",
+        "parameters": {
+          "query": "Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T15:48:36.555344"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T15:54:08.469245"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: Book a hotel room with a king bed (\u5927\u5e8a\u623f) for check-in today (2026-06-09) and check-out tomorrow (2026-06-10).",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_6575bd5e9d384a13bfc49a10",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "Book a hotel room with a king bed (\u5927\u5e8a\u623f) for check-in today (2026-06-09) and check-out tomorrow (2026-06-10)."
+        }
+      },
+      "timestamp": "2026-06-09T15:54:14.876594"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_fc0c229a968644d781fe3a56",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T15:54:18.200194"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel with king bed available for check-in 2026-06-09 and check-out 2026-06-10\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_ff18aae0d97d46f1b9029550",
+        "parameters": {
+          "query": "Airport hotel with king bed available for check-in 2026-06-09 and check-out 2026-06-10",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T15:54:22.764056"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T16:33:18.974714"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: Book a hotel room with a king-size bed (\u5927\u5e8a\u623f) for check-in today (2026-06-09) and check-out tomorrow (2026-06-10) at an Airport location.",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_1fb85e4a13d34951951f7dd4",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "Book a hotel room with a king-size bed (\u5927\u5e8a\u623f) for check-in today (2026-06-09) and check-out tomorrow (2026-06-10) at an Airport location."
+        }
+      },
+      "timestamp": "2026-06-09T16:33:25.475081"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: Book a hotel room with a king-size bed for one night, checking in today (2026-06-09) and checking out tomorrow (2026-06-10).",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_026d95dcde924e248e38086e",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "Book a hotel room with a king-size bed for one night, checking in today (2026-06-09) and checking out tomorrow (2026-06-10)."
+        }
+      },
+      "timestamp": "2026-06-09T16:33:32.542400"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel with king-size bed available for check-in 2026-06-09 and check-out 2026-06-10\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_d9e5f38de2d6446d88b0dfa5",
+        "parameters": {
+          "query": "Airport hotel with king-size bed available for check-in 2026-06-09 and check-out 2026-06-10",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T16:33:36.526333"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T17:00:45.465534"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: Book a hotel room at Airport for check-in today (2026-06-09) and check-out tomorrow (2026-06-10). The user requests a king-size bed room.",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_7dd9a072fdf14d50a9ef9366",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "Book a hotel room at Airport for check-in today (2026-06-09) and check-out tomorrow (2026-06-10). The user requests a king-size bed room."
+        }
+      },
+      "timestamp": "2026-06-09T17:00:54.953470"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_35eac2f034e34fcaaee831fb",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T17:01:00.388269"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel with king-size bed available for check-in today 2026-06-09 and check-out tomorrow 2026-06-10\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_52aa2f3b47f44b7da2a40c10",
+        "parameters": {
+          "query": "Airport hotel with king-size bed available for check-in today 2026-06-09 and check-out tomorrow 2026-06-10",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T17:01:04.462628"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T17:19:13.332746"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_4e283ac3a47a4c6b84f6533f",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T17:19:23.652941"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_d2589ec3b54641188448ff06",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T17:19:30.753930"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_d61aacfb111344aab6a0dcdb",
+        "parameters": {
+          "query": "Airport hotel, check-in 2026-06-09, check-out 2026-06-10, king bed",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T17:19:37.415636"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "\u5e2e\u6211\u9884\u8ba2Airport hotel\uff0c\u4eca\u5929\u5165\u4f4f\uff0c\u660e\u5929\u9000\u623f\uff0c\u5927\u5e8a\u623f",
+      "timestamp": "2026-06-09T17:26:18.710731"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_6cf2c0bbbc8341b3930b7944",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T17:26:25.680122"
+    },
+    {
+      "type": "tool_call",
+      "title": "ToHotelBookingAssistant call",
+      "content": "location: Airport\ncheckin_date: 2026-06-09\ncheckout_date: 2026-06-10\nrequest: \u9884\u8ba2\u5927\u5e8a\u623f",
+      "details": {
+        "tool_name": "ToHotelBookingAssistant",
+        "tool_call_id": "call_f5f609a507584595a121911a",
+        "parameters": {
+          "location": "Airport",
+          "checkin_date": "2026-06-09",
+          "checkout_date": "2026-06-10",
+          "request": "\u9884\u8ba2\u5927\u5e8a\u623f"
+        }
+      },
+      "timestamp": "2026-06-09T17:26:42.521419"
+    },
+    {
+      "type": "tool_call",
+      "title": "search_hotels call",
+      "content": "query: Airport hotel with king bed available for check-in today 2026-06-09 and check-out tomorrow 2026-06-10\nlimit: 5",
+      "details": {
+        "tool_name": "search_hotels",
+        "tool_call_id": "call_507845dec06a4f40b625f0a6",
+        "parameters": {
+          "query": "Airport hotel with king bed available for check-in today 2026-06-09 and check-out tomorrow 2026-06-10",
+          "limit": 5
+        }
+      },
+      "timestamp": "2026-06-09T17:26:49.234793"
+    }
+  ],
+  "created_at": "2026-06-09T14:58:54.026381"
+}

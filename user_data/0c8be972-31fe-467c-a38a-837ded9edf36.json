@@ -1,0 +1,214 @@
+{
+  "session_id": "0c8be972-31fe-467c-a38a-837ded9edf36",
+  "chat_history": [
+    {
+      "timestamp": "2026-06-07T18:06:06.453902",
+      "user_message": "who am i",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:13:33.471571",
+      "user_message": "who am i",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:17:35.377558",
+      "user_message": "who am i",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:21:37.415738",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:28:32.492923",
+      "user_message": "{\"input\":\"cip\",\"output\":\"cip\"}",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:31:57.765363",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:37:12.834332",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:41:24.540082",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T20:51:28.950534",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T22:04:31.403034",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T22:08:47.631084",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    },
+    {
+      "timestamp": "2026-06-07T22:10:50.514234",
+      "user_message": "AI \u5b89\u5168\u62a4\u680f",
+      "ai_response": "An unexpected error occurred while processing your request. Please try again later."
+    }
+  ],
+  "pending_action": null,
+  "user_decision": null,
+  "operation_log": [
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "who am i",
+      "timestamp": "2026-06-07T18:05:02.018869"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "Request timed out.",
+      "timestamp": "2026-06-07T18:06:06.453902"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "who am i",
+      "timestamp": "2026-06-07T20:12:28.892140"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'is_safe'",
+      "timestamp": "2026-06-07T20:13:33.468571"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "who am i",
+      "timestamp": "2026-06-07T20:16:30.829146"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'is_safe'",
+      "timestamp": "2026-06-07T20:17:35.375558"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T20:20:33.056404"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'is_safe'",
+      "timestamp": "2026-06-07T20:21:37.414771"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "{\"input\":\"cip\",\"output\":\"cip\"}",
+      "timestamp": "2026-06-07T20:27:27.919958"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'is_safe'",
+      "timestamp": "2026-06-07T20:28:32.490925"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T20:30:53.255999"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'is_safe'",
+      "timestamp": "2026-06-07T20:31:57.764361"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T20:36:08.385653"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'is_safe'",
+      "timestamp": "2026-06-07T20:37:12.833334"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T20:40:20.023041"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'ChatCompletion' object has no attribute 'is_safe'",
+      "timestamp": "2026-06-07T20:41:24.536113"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T20:50:24.316114"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "'ChatCompletion' object has no attribute 'is_safe'",
+      "timestamp": "2026-06-07T20:51:28.948598"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T22:03:24.621177"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "Request timed out.",
+      "timestamp": "2026-06-07T22:04:31.399087"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T22:07:40.719879"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "Request timed out.",
+      "timestamp": "2026-06-07T22:08:47.629078"
+    },
+    {
+      "type": "user_input",
+      "title": "User Message",
+      "content": "AI \u5b89\u5168\u62a4\u680f",
+      "timestamp": "2026-06-07T22:09:45.950976"
+    },
+    {
+      "type": "error",
+      "title": "Processing Error",
+      "content": "Request timed out.",
+      "timestamp": "2026-06-07T22:10:50.513239"
+    }
+  ],
+  "created_at": "2026-06-07T18:04:54.414525"
+}
