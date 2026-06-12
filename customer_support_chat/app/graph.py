@@ -8,7 +8,7 @@ from langchain_core.messages import HumanMessage
 # from gohumanloop.core.manager import DefaultHumanLoopManager
 # from gohumanloop.adapters.langgraph_adapter import HumanloopAdapter
 # from gohumanloop.providers.terminal_provider import TerminalProvider
-from customer_support_chat.app.core.humanloop_manager import humanloop_adapter
+# from customer_support_chat.app.core.humanloop_manager import humanloop_adapter
 
 from customer_support_chat.app.core.state import State
 from customer_support_chat.app.core.logger import logger
@@ -418,7 +418,7 @@ builder.add_node("primary_assistant", primary_assistant)
 builder.add_node(
   "primary_assistant_tools", create_tool_node_with_fallback(primary_assistant_tools)
 )
-builder.add_edge("fetch_user_info", "primary_assistant")
+# builder.add_edge("fetch_user_info", "primary_assistant")
 
 def route_primary_assistant(state: State) -> Literal[
   "primary_assistant_tools",

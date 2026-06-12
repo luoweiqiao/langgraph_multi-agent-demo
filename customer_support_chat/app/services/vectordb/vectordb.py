@@ -19,13 +19,13 @@ class VectorDB:
         if settings.OPENAI_BASE_URL:
             self.embeddings = OpenAIEmbeddings(
                 model="embedding-3",
-                openai_api_key=settings.OPENAI_API_KEY,
-                openai_api_base=settings.OPENAI_BASE_URL
+                api_key=settings.OPENAI_API_KEY,
+                base_url=settings.OPENAI_BASE_URL
             )
         else:
             self.embeddings = OpenAIEmbeddings(
                 model="embedding-3",
-                openai_api_key=settings.OPENAI_API_KEY
+                api_key=settings.OPENAI_API_KEY
             )
         self.create_collection()
 
