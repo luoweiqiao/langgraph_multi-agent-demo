@@ -264,8 +264,9 @@ def create_approval():
     try:
         data = request.get_json()
         
-        # 生成唯一请求 ID
-        request_id = str(uuid.uuid4())
+        # 使用 SDK 传入的 request_id，而不是自己生成
+        # SDK 会使用这个 request_id 来轮询状态
+        request_id = data.get('request_id', str(uuid.uuid4()))
         
         # 提取工具调用信息
         tool_calls = []
@@ -307,14 +308,21 @@ def create_approval():
             logger.error(f"❌ 发送飞书通知失败: {e}")
         
         return jsonify({
+            "success": True,
             "request_id": request_id,
             "status": "pending",
+            "tool_calls": tool_calls,
+            "user_id": data.get('user_id', data.get('userId', '')),
+            "session_id": data.get('session_id', data.get('sessionId', '')),
+            "metadata": data.get('metadata', {}),
+            "created_at": approval["created_at"],
+            "updated_at": approval["updated_at"],
             "message": "审核请求已创建，等待管理员审核"
         }), 201
         
     except Exception as e:
         logger.error(f"❌ 创建审核请求失败: {e}")
-        return jsonify({"error": str(e)}), 500
+        return jsonify({"success": False, "error": str(e)}), 500
 
 
 @app.route('/api/v1/humanloop/request/<request_id>', methods=['GET'])
@@ -326,9 +334,32 @@ def get_approval(request_id):
     approval = pending_approvals.get(request_id)
     
     if not approval:
-        return jsonify({"error": "审核请求不存在"}), 404
+        return jsonify({"success": False, "error": "审核请求不存在"}), 404
     
-    return jsonify(approval)
+    # GoHumanLoop SDK 期望的响应格式（小写状态）
+    status_map = {
+        "pending": "pending",
+        "approved": "approved",
+        "rejected": "rejected"
+    }
+    
+    return jsonify({
+        "success": True,
+        "request_id": approval["request_id"],
+        "status": status_map.get(approval["status"], "pending"),
+        "tool_calls": approval["tool_calls"],
+        "user_id": approval["user_id"],
+        "session_id": approval["session_id"],
+        "metadata": approval["metadata"],
+        "created_at": approval["created_at"],
+        "updated_at": approval["updated_at"],
+        "action": approval["action"],
+        "comment": approval["comment"],
+        "response": approval.get("response", {}),
+        "feedback": approval.get("feedback", {}),
+        "responded_by": approval.get("responded_by"),
+        "responded_at": approval.get("responded_at")
+    })
 
 
 # 兼容旧版 API
@@ -347,37 +378,40 @@ def handle_approval(request_id):
     approval = pending_approvals.get(request_id)
     
     if not approval:
-        return jsonify({"error": "审核请求不存在"}), 404
+        return jsonify({"success": False, "error": "审核请求不存在"}), 404
     
     if approval['status'] != 'pending':
-        return jsonify({"error": "审核请求已处理"}), 400
+        return jsonify({"success": False, "error": "审核请求已处理"}), 400
     
     try:
         data = request.get_json() or {}
         action = data.get('action', '').lower()
         
         if action not in ['approve', 'reject']:
-            return jsonify({"error": "无效的操作"}), 400
+            return jsonify({"success": False, "error": "无效的操作"}), 400
         
         # 更新审核状态
         approval['status'] = 'approved' if action == 'approve' else 'rejected'
         approval['action'] = action
         approval['comment'] = data.get('comment')
         approval['updated_at'] = datetime.now().isoformat()
+        approval['responded_by'] = 'admin'
+        approval['responded_at'] = datetime.now().isoformat()
         
         pending_approvals[request_id] = approval
         
         logger.info(f"✅ 审核请求 {request_id} 已{approval['status']}")
         
         return jsonify({
+            "success": True,
             "request_id": request_id,
-            "status": approval['status'],
+            "status": "approved" if action == 'approve' else "rejected",
             "message": "审核已处理"
         })
     
     except Exception as e:
         logger.error(f"❌ 处理审核请求失败: {e}")
-        return jsonify({"error": str(e)}), 500
+        return jsonify({"success": False, "error": str(e)}), 500
 
 
 # 兼容旧版 API
@@ -448,6 +482,121 @@ def feishu_callback(request_id):
     </body>
     </html>
     """
+
+
+# GoHumanLoop SDK 状态查询端点
+@app.route('/api/v1/humanloop/status', methods=['GET'])
+def get_humanloop_status():
+    """
+    GoHumanLoop SDK 状态查询端点
+    SDK 轮询审核状态时调用此端点
+    """
+    conversation_id = request.args.get('conversation_id')
+    request_id = request.args.get('request_id')
+    
+    if not conversation_id or not request_id:
+        return jsonify({"success": False, "error": "缺少必要参数"}), 400
+    
+    # 查找审核请求
+    approval = None
+    for appr in pending_approvals.values():
+        if appr['request_id'] == request_id:
+            approval = appr
+            break
+    
+    if not approval:
+        return jsonify({"success": False, "error": "审核请求不存在"}), 404
+    
+    # GoHumanLoop SDK 期望的状态格式（小写）
+    status_map = {
+        "pending": "pending",
+        "approved": "approved",
+        "rejected": "rejected"
+    }
+    
+    return jsonify({
+        "success": True,
+        "request_id": approval["request_id"],
+        "status": status_map.get(approval["status"], "pending"),
+        "response": approval.get("response", {}),
+        "feedback": approval.get("feedback", {}),
+        "responded_by": approval.get("responded_by"),
+        "responded_at": approval.get("responded_at"),
+        "metadata": approval.get("metadata", {})
+    })
+
+
+# GoHumanLoop SDK 兼容端点
+@app.route('/api/humanloop/request', methods=['GET', 'POST'])
+def create_approval_sdk():
+    """
+    GoHumanLoop SDK 兼容的创建审核请求端点
+    """
+    if request.method == 'GET':
+        return get_all_approvals()
+    return create_approval()
+
+
+@app.route('/api/humanloop/request/<request_id>', methods=['GET'])
+def get_approval_sdk(request_id):
+    """
+    GoHumanLoop SDK 兼容的查询审核状态端点
+    """
+    return get_approval(request_id)
+
+
+@app.route('/api/humanloop/request/<request_id>/approve', methods=['POST'])
+def approve_approval_sdk(request_id):
+    """
+    GoHumanLoop SDK 兼容的批准端点
+    """
+    approval = pending_approvals.get(request_id)
+    
+    if not approval:
+        return jsonify({"error": "审核请求不存在"}), 404
+    
+    if approval['status'] != 'pending':
+        return jsonify({"error": "审核请求已处理"}), 400
+    
+    approval['status'] = 'approved'
+    approval['action'] = 'approve'
+    approval['updated_at'] = datetime.now().isoformat()
+    
+    pending_approvals[request_id] = approval
+    logger.info(f"✅ 审核请求 {request_id} 已批准")
+    
+    return jsonify({
+        "request_id": request_id,
+        "status": "APPROVED",
+        "message": "审核已批准"
+    })
+
+
+@app.route('/api/humanloop/request/<request_id>/reject', methods=['POST'])
+def reject_approval_sdk(request_id):
+    """
+    GoHumanLoop SDK 兼容的拒绝端点
+    """
+    approval = pending_approvals.get(request_id)
+    
+    if not approval:
+        return jsonify({"error": "审核请求不存在"}), 404
+    
+    if approval['status'] != 'pending':
+        return jsonify({"error": "审核请求已处理"}), 400
+    
+    approval['status'] = 'rejected'
+    approval['action'] = 'reject'
+    approval['updated_at'] = datetime.now().isoformat()
+    
+    pending_approvals[request_id] = approval
+    logger.info(f"✅ 审核请求 {request_id} 已拒绝")
+    
+    return jsonify({
+        "request_id": request_id,
+        "status": "REJECTED",
+        "message": "审核已拒绝"
+    })
 
 
 if __name__ == '__main__':
